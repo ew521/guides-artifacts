@@ -37,12 +37,12 @@
           "bytes": 49784,
           "kind": "teaser",
           "path": "pt/teaser.json",
-          "sha256": "5876d77f7d51dd3f72ffb32b4d3c73ddff3ae6958cdc82ef600e6fbb46b29aad"
+          "sha256": "7194e3580d72090be7fc66bdc3a07bd7fbcc360b4fa901354a10597a90b219a5"
         }
       ],
       "schema_version": 4
     }
   ],
-  "generated_on": "2026-11-18",
+  "generated_on": "2026-11-22",
   "manifest_version": 1
 }
