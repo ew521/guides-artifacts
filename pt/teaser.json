@@ -1,7 +1,7 @@
 {
   "country": "pt",
   "counts": {
-    "dated": 0
+    "dated": 7
   },
   "kind": "teaser",
   "records": [
@@ -485,6 +485,28 @@
     },
     {
       "aliases": [
+        "Jardim Encantado"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-0805-faro-jardim-encantado",
+      "local_name": "Jardim Encantado",
+      "locality": {
+        "island": null,
+        "municipality": "Faro",
+        "municipality_code": "0805",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Faro Enchanted Garden",
+      "source_url": "https://www.cm-faro.pt/pt/agenda.aspx"
+    },
+    {
+      "aliases": [
         "Algarve Wine Session"
       ],
       "categories": [
@@ -503,6 +525,116 @@
       },
       "name": "Algarve Wine Session",
       "source_url": "https://www.vinhosdoalgarve.pt/cva-apresenta-na-btl-2026-a-campanha-algarve-wine-road-experience/"
+    },
+    {
+      "aliases": [
+        "Feira da Serra de Natal"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-0808-loule-feira-da-serra-de-natal",
+      "local_name": "Feira da Serra de Natal",
+      "locality": {
+        "island": null,
+        "municipality": "Loulé",
+        "municipality_code": "0808",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Loulé Serra Christmas Fair",
+      "source_url": "https://www.cm-loule.pt/pt/noticias-listagem.aspx"
+    },
+    {
+      "aliases": [
+        "Magia do Natal"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-0808-loule-magia-do-natal",
+      "local_name": "Magia do Natal",
+      "locality": {
+        "island": null,
+        "municipality": "Loulé",
+        "municipality_code": "0808",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Loulé Christmas Magic",
+      "source_url": "https://www.cm-loule.pt/pt/noticias-listagem.aspx"
+    },
+    {
+      "aliases": [
+        "Mercadinho de Natal - Boliqueime"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-0808-loule-mercadinho-de-natal-boliqueime",
+      "local_name": "Mercadinho de Natal - Boliqueime",
+      "locality": {
+        "island": null,
+        "municipality": "Loulé",
+        "municipality_code": "0808",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Boliqueime Christmas Market",
+      "source_url": "https://www.cm-loule.pt/pt/agenda.aspx?page=2"
+    },
+    {
+      "aliases": [
+        "Mercado de Natal - Almancil"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-0808-loule-mercado-de-natal-almancil",
+      "local_name": "Mercado de Natal - Almancil",
+      "locality": {
+        "island": null,
+        "municipality": "Loulé",
+        "municipality_code": "0808",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Almancil Christmas Market",
+      "source_url": "https://www.cm-loule.pt/pt/agenda.aspx?page=2"
+    },
+    {
+      "aliases": [
+        "Festival da Sardinha"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-0811-portimao-festival-da-sardinha",
+      "local_name": "Festival da Sardinha",
+      "locality": {
+        "island": null,
+        "municipality": "Portimão",
+        "municipality_code": "0811",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Portimão Sardine Festival",
+      "source_url": "https://festivaldasardinha.pt/"
     },
     {
       "aliases": [
@@ -783,6 +915,28 @@
         "subdivision": "Lisboa"
       },
       "name": "Festas de Lisboa"
+    },
+    {
+      "aliases": [
+        "O Natal chega de Metro"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1106-lisboa-o-natal-chega-de-metro",
+      "local_name": "O Natal chega de Metro",
+      "locality": {
+        "island": null,
+        "municipality": "Lisboa",
+        "municipality_code": "1106",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "Lisbon Christmas by Metro",
+      "source_url": "https://www.agendalx.pt/"
     },
     {
       "aliases": [
@@ -1109,6 +1263,51 @@
         "subdivision": "Porto"
       },
       "name": "São João Festivities – Porto"
+    },
+    {
+      "aliases": [
+        "Festa da Rabanada",
+        "Festa da Rabanada Poveira"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-1313-povoa-de-varzim-festa-da-rabanada",
+      "local_name": "Festa da Rabanada",
+      "locality": {
+        "island": null,
+        "municipality": "Póvoa de Varzim",
+        "municipality_code": "1313",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Póvoa de Varzim Rabanada Festival",
+      "source_url": "https://www.cm-pvarzim.pt/agenda/"
+    },
+    {
+      "aliases": [
+        "Aqui é Natal",
+        "Animação de Natal"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1314-santo-tirso-aqui-e-natal",
+      "local_name": "Aqui é Natal",
+      "locality": {
+        "island": null,
+        "municipality": "Santo Tirso",
+        "municipality_code": "1314",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Santo Tirso Christmas",
+      "source_url": "https://www.cm-stirso.pt/pages/10"
     },
     {
       "aliases": [

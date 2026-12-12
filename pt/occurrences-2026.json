@@ -139,6 +139,25 @@
       "unverified_reason": "homepage-only"
     },
     {
+      "checked_on": "2026-12-02",
+      "event_id": "pt-0805-faro-jardim-encantado",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-faro",
+      "source_url": "https://www.cm-faro.pt/pt/agenda.aspx",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-24",
+            "start": "2026-12-01"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-09-25",
       "event_id": "pt-0808-loule-algarve-wine-session",
       "recurrence": {
@@ -151,6 +170,101 @@
           {
             "end": "2026-10-12",
             "start": "2026-10-12"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-02",
+      "event_id": "pt-0808-loule-feira-da-serra-de-natal",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-loule",
+      "source_url": "https://www.cm-loule.pt/pt/noticias-listagem.aspx",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-06",
+            "start": "2026-12-05"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-11-26",
+      "event_id": "pt-0808-loule-magia-do-natal",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-loule",
+      "source_url": "https://www.cm-loule.pt/pt/noticias-listagem.aspx",
+      "timing": {
+        "dates": [
+          {
+            "end": "2027-01-06",
+            "start": "2026-12-05"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-02",
+      "event_id": "pt-0808-loule-mercadinho-de-natal-boliqueime",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-loule",
+      "source_url": "https://www.cm-loule.pt/pt/agenda.aspx?page=2",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-13",
+            "start": "2026-12-12"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-02",
+      "event_id": "pt-0808-loule-mercado-de-natal-almancil",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-loule",
+      "source_url": "https://www.cm-loule.pt/pt/agenda.aspx?page=2",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-13",
+            "start": "2026-12-11"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-10-08",
+      "event_id": "pt-0811-portimao-festival-da-sardinha",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-festivaldasardinha-official",
+      "source_url": "https://festivaldasardinha.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-08-09",
+            "start": "2026-08-04"
           }
         ],
         "level": "published",
@@ -247,6 +361,25 @@
           {
             "end": "2026-11-28",
             "start": "2026-11-28"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-11-26",
+      "event_id": "pt-1106-lisboa-o-natal-chega-de-metro",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-lisboa",
+      "source_url": "https://www.agendalx.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-17",
+            "start": "2026-11-27"
           }
         ],
         "level": "published",
@@ -362,6 +495,44 @@
           {
             "end": "2026-11-21",
             "start": "2026-11-21"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-02",
+      "event_id": "pt-1313-povoa-de-varzim-festa-da-rabanada",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-povoa-de-varzim",
+      "source_url": "https://www.cm-pvarzim.pt/agenda/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-13",
+            "start": "2026-12-13"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-02",
+      "event_id": "pt-1314-santo-tirso-aqui-e-natal",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-santo-tirso",
+      "source_url": "https://www.cm-stirso.pt/pages/10",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-31",
+            "start": "2026-11-28"
           }
         ],
         "level": "published",

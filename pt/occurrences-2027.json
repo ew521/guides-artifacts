@@ -3,6 +3,25 @@
   "kind": "occurrences",
   "records": [
     {
+      "checked_on": "2026-10-08",
+      "event_id": "pt-0811-portimao-festival-da-sardinha",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-festivaldasardinha-official",
+      "source_url": "https://festivaldasardinha.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2027-08-08",
+            "start": "2027-08-03"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-11-01",
       "event_id": "pt-1101-alenquer-alma-do-vinho",
       "recurrence": {
