@@ -22,6 +22,25 @@
       }
     },
     {
+      "checked_on": "2026-12-03",
+      "event_id": "pt-1105-cascais-chefs-on-fire-cascais",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-chefsonfire-official",
+      "source_url": "https://chefsonfire.com/bilhetes",
+      "timing": {
+        "dates": [
+          {
+            "end": "2027-09-19",
+            "start": "2027-09-18"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-11-01",
       "event_id": "pt-1312-porto-essencia-do-vinho-porto",
       "recurrence": {

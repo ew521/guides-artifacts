@@ -14,13 +14,43 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-alcacer-do-sal",
+      "label": "Câmara Municipal de Alcácer do Sal"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-alcobaca",
       "label": "Câmara Municipal de Alcobaça"
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-alcoutim",
+      "label": "Câmara Municipal de Alcoutim"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-alenquer",
       "label": "Câmara Municipal de Alenquer"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-aljezur",
+      "label": "Câmara Municipal de Aljezur"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-almada",
+      "label": "Câmara Municipal de Almada"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-amadora",
+      "label": "Câmara Municipal da Amadora"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-amarante",
+      "label": "Câmara Municipal de Amarante"
     },
     {
       "authority_tier": "municipality",
@@ -34,13 +64,28 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-arruda-dos-vinhos",
+      "label": "Câmara Municipal de Arruda dos Vinhos"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-baiao",
       "label": "Câmara Municipal de Baião"
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-barreiro",
+      "label": "Câmara Municipal do Barreiro"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-benavente",
       "label": "Câmara Municipal de Benavente"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-cadaval",
+      "label": "Câmara Municipal do Cadaval"
     },
     {
       "authority_tier": "municipality",
@@ -59,6 +104,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-cascais",
+      "label": "Câmara Municipal de Cascais"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-castelo-branco",
       "label": "Câmara Municipal de Castelo Branco"
     },
@@ -74,8 +124,23 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-castro-marim",
+      "label": "Câmara Municipal de Castro Marim"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-elvas",
       "label": "Câmara Municipal de Elvas"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-faro",
+      "label": "Câmara Municipal de Faro"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-felgueiras",
+      "label": "Câmara Municipal de Felgueiras"
     },
     {
       "authority_tier": "municipality",
@@ -94,8 +159,33 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-grandola",
+      "label": "Câmara Municipal de Grândola"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-guarda",
       "label": "Câmara Municipal de Guarda"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-lagoa",
+      "label": "Câmara Municipal de Lagoa"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-lagos",
+      "label": "Câmara Municipal de Lagos"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-lisboa",
+      "label": "Câmara Municipal de Lisboa"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-loule",
+      "label": "Câmara Municipal de Loulé"
     },
     {
       "authority_tier": "municipality",
@@ -104,8 +194,18 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-lourinha",
+      "label": "Câmara Municipal da Lourinhã"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-macao",
       "label": "Câmara Municipal de Mação"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-maia",
+      "label": "Câmara Municipal da Maia"
     },
     {
       "authority_tier": "municipality",
@@ -114,8 +214,18 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-marco-de-canaveses",
+      "label": "Câmara Municipal de Marco de Canaveses"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-marvao",
       "label": "Câmara Municipal de Marvão"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-matosinhos",
+      "label": "Câmara Municipal de Matosinhos"
     },
     {
       "authority_tier": "municipality",
@@ -126,6 +236,21 @@
       "authority_tier": "municipality",
       "id": "pt-cm-mogadouro",
       "label": "Câmara Municipal de Mogadouro"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-moita",
+      "label": "Câmara Municipal da Moita"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-monchique",
+      "label": "Câmara Municipal de Monchique"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-montijo",
+      "label": "Câmara Municipal do Montijo"
     },
     {
       "authority_tier": "municipality",
@@ -149,8 +274,23 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-odivelas",
+      "label": "Câmara Municipal de Odivelas"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-pacos-de-ferreira",
+      "label": "Câmara Municipal de Paços de Ferreira"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-palmela",
       "label": "Câmara Municipal de Palmela"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-paredes",
+      "label": "Câmara Municipal de Paredes"
     },
     {
       "authority_tier": "municipality",
@@ -169,8 +309,23 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-portimao",
+      "label": "Câmara Municipal de Portimão"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-porto",
+      "label": "Câmara Municipal do Porto"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-porto-santo",
       "label": "Câmara Municipal de Porto Santo"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-povoa-de-varzim",
+      "label": "Câmara Municipal da Póvoa de Varzim"
     },
     {
       "authority_tier": "municipality",
@@ -189,6 +344,16 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-santiago-do-cacem",
+      "label": "Câmara Municipal de Santiago do Cacém"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-santo-tirso",
+      "label": "Câmara Municipal de Santo Tirso"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-sao-joao-da-pesqueira",
       "label": "Câmara Municipal de São João da Pesqueira"
     },
@@ -199,8 +364,38 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-seixal",
+      "label": "Câmara Municipal do Seixal"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-sernancelhe",
       "label": "Câmara Municipal de Sernancelhe"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-sesimbra",
+      "label": "Câmara Municipal de Sesimbra"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-setubal",
+      "label": "Câmara Municipal de Setúbal"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-silves",
+      "label": "Câmara Municipal de Silves"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-sines",
+      "label": "Câmara Municipal de Sines"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-sobral-de-monte-agraco",
+      "label": "Câmara Municipal de Sobral de Monte Agraço"
     },
     {
       "authority_tier": "municipality",
@@ -211,6 +406,21 @@
       "authority_tier": "municipality",
       "id": "pt-cm-tavira",
       "label": "Câmara Municipal de Tavira"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-torres-vedras",
+      "label": "Câmara Municipal de Torres Vedras"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-trofa",
+      "label": "Câmara Municipal da Trofa"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-valongo",
+      "label": "Câmara Municipal de Valongo"
     },
     {
       "authority_tier": "municipality",
@@ -229,6 +439,16 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-vila-do-bispo",
+      "label": "Câmara Municipal de Vila do Bispo"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-vila-do-conde",
+      "label": "Câmara Municipal de Vila do Conde"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-vila-franca-de-xira",
       "label": "Câmara Municipal de Vila Franca de Xira"
     },
@@ -236,6 +456,11 @@
       "authority_tier": "municipality",
       "id": "pt-cm-vila-nova-de-famalicao",
       "label": "Câmara Municipal de Vila Nova de Famalicão"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-vila-nova-de-gaia",
+      "label": "Câmara Municipal de Vila Nova de Gaia"
     },
     {
       "authority_tier": "municipality",
@@ -319,6 +544,11 @@
     },
     {
       "authority_tier": "organiser",
+      "id": "pt-festivaldasardinha-official",
+      "label": "the festival's own site"
+    },
+    {
+      "authority_tier": "organiser",
       "id": "pt-festivalnacionaldegastronomia-official",
       "label": "the event's own organiser site"
     },
@@ -341,6 +571,11 @@
       "authority_tier": "organiser",
       "id": "pt-tabuleiros-official",
       "label": "Comissão Central da Festa dos Tabuleiros"
+    },
+    {
+      "authority_tier": "regional",
+      "id": "pt-visitlisboa",
+      "label": "Turismo de Lisboa"
     },
     {
       "authority_tier": "regional",
