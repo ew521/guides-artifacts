@@ -502,6 +502,44 @@
       }
     },
     {
+      "checked_on": "2026-11-14",
+      "event_id": "pt-1312-porto-mercado-de-natal-do-mercado-ferreira-borges",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-porto",
+      "source_url": "https://www.agenda-porto.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2027-01-06",
+            "start": "2026-11-14"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-11-26",
+      "event_id": "pt-1312-porto-praca-da-fantasia",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-porto",
+      "source_url": "https://www.agenda-porto.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2027-01-10",
+            "start": "2026-11-28"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-12-02",
       "event_id": "pt-1313-povoa-de-varzim-festa-da-rabanada",
       "recurrence": {

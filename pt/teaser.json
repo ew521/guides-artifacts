@@ -1,7 +1,7 @@
 {
   "country": "pt",
   "counts": {
-    "dated": 7
+    "dated": 9
   },
   "kind": "teaser",
   "records": [
@@ -1263,6 +1263,51 @@
         "subdivision": "Porto"
       },
       "name": "São João Festivities – Porto"
+    },
+    {
+      "aliases": [
+        "Mercado de Natal do Mercado Ferreira Borges",
+        "Mercado de Natal"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1312-porto-mercado-de-natal-do-mercado-ferreira-borges",
+      "local_name": "Mercado de Natal do Mercado Ferreira Borges",
+      "locality": {
+        "island": null,
+        "municipality": "Porto",
+        "municipality_code": "1312",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Ferreira Borges Christmas Market",
+      "source_url": "https://www.agenda-porto.pt/"
+    },
+    {
+      "aliases": [
+        "Praça da Fantasia"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1312-porto-praca-da-fantasia",
+      "local_name": "Praça da Fantasia",
+      "locality": {
+        "island": null,
+        "municipality": "Porto",
+        "municipality_code": "1312",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Porto Fantasy Square",
+      "source_url": "https://www.agenda-porto.pt/"
     },
     {
       "aliases": [
