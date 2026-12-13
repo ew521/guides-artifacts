@@ -406,6 +406,25 @@
       }
     },
     {
+      "checked_on": "2026-09-29",
+      "event_id": "pt-1107-loures-festa-do-vinho-e-das-vindimas",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-loures",
+      "source_url": "https://cm-loures.pt/ListaAgenda.aspx",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-10-11",
+            "start": "2026-10-09"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-10-02",
       "event_id": "pt-1113-torres-vedras-festas-de-torres-vedras",
       "recurrence": {

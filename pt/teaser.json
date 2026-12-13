@@ -986,6 +986,29 @@
     },
     {
       "aliases": [
+        "Festa do Vinho e das Vindimas",
+        "Festa do Vinho e das Vindimas de Bucelas"
+      ],
+      "categories": [
+        "wine",
+        "culture"
+      ],
+      "event_id": "pt-1107-loures-festa-do-vinho-e-das-vindimas",
+      "local_name": "Festa do Vinho e das Vindimas",
+      "locality": {
+        "island": null,
+        "municipality": "Loures",
+        "municipality_code": "1107",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "Bucelas Wine and Harvest Festival",
+      "source_url": "https://cm-loures.pt/ListaAgenda.aspx"
+    },
+    {
+      "aliases": [
         "Festas de Torres Vedras"
       ],
       "categories": [
