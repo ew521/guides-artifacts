@@ -1,7 +1,7 @@
 {
   "country": "pt",
   "counts": {
-    "dated": 9
+    "dated": 11
   },
   "kind": "teaser",
   "records": [
@@ -918,6 +918,28 @@
     },
     {
       "aliases": [
+        "Mercado de Natal no Rossio"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1106-lisboa-mercado-de-natal-no-rossio",
+      "local_name": "Mercado de Natal no Rossio",
+      "locality": {
+        "island": null,
+        "municipality": "Lisboa",
+        "municipality_code": "1106",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "Rossio Christmas Market",
+      "source_url": "https://www.visitlisboa.com/pt-pt/eventos?page=2"
+    },
+    {
+      "aliases": [
         "O Natal chega de Metro"
       ],
       "categories": [
@@ -961,6 +983,28 @@
       },
       "name": "Grandes Escolhas Wines & Flavours",
       "source_url": "https://grandesescolhas.com/vinhosesabores/"
+    },
+    {
+      "aliases": [
+        "Wonderland Lisboa"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1106-lisboa-wonderland-lisboa",
+      "local_name": "Wonderland Lisboa",
+      "locality": {
+        "island": null,
+        "municipality": "Lisboa",
+        "municipality_code": "1106",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "Wonderland Lisbon",
+      "source_url": "https://www.agendalx.pt/"
     },
     {
       "aliases": [
@@ -1312,6 +1356,28 @@
     },
     {
       "aliases": [
+        "Mercado Vivo"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1312-porto-mercado-vivo",
+      "local_name": "Mercado Vivo",
+      "locality": {
+        "island": null,
+        "municipality": "Porto",
+        "municipality_code": "1312",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Mercado Vivo Christmas Market",
+      "source_url": "https://www.agenda-porto.pt/"
+    },
+    {
+      "aliases": [
         "Praça da Fantasia"
       ],
       "categories": [
@@ -1636,6 +1702,28 @@
     },
     {
       "aliases": [
+        "Mercado de Natal na Moita"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1506-moita-mercado-de-natal-na-moita",
+      "local_name": "Mercado de Natal na Moita",
+      "locality": {
+        "island": null,
+        "municipality": "Moita",
+        "municipality_code": "1506",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Setúbal"
+      },
+      "name": "Moita Christmas Market",
+      "source_url": "https://www.cm-moita.pt/conhecer/agenda-de-eventos"
+    },
+    {
+      "aliases": [
         "Feira Medieval de Palmela"
       ],
       "categories": [
@@ -1677,6 +1765,28 @@
       },
       "name": "Palmela Grape Harvest Festival",
       "source_url": "https://festadasvindimas.pt/"
+    },
+    {
+      "aliases": [
+        "Sopa Caramela na Praça"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1508-palmela-sopa-caramela-na-praca",
+      "local_name": "Sopa Caramela na Praça",
+      "locality": {
+        "island": null,
+        "municipality": "Palmela",
+        "municipality_code": "1508",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Setúbal"
+      },
+      "name": "Caramela Soup at the Market (Pinhal Novo)",
+      "source_url": "https://www.cm-palmela.pt/viver/cultura/agenda-de-eventos"
     },
     {
       "aliases": [

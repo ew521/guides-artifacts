@@ -368,6 +368,25 @@
       }
     },
     {
+      "checked_on": "2026-12-14",
+      "event_id": "pt-1106-lisboa-mercado-de-natal-no-rossio",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-visitlisboa",
+      "source_url": "https://www.visitlisboa.com/pt-pt/eventos?page=2",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-21",
+            "start": "2026-11-15"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-11-26",
       "event_id": "pt-1106-lisboa-o-natal-chega-de-metro",
       "recurrence": {
@@ -399,6 +418,25 @@
           {
             "end": "2026-10-19",
             "start": "2026-10-17"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-14",
+      "event_id": "pt-1106-lisboa-wonderland-lisboa",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-lisboa",
+      "source_url": "https://www.agendalx.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2027-01-03",
+            "start": "2026-11-27"
           }
         ],
         "level": "published",
@@ -540,6 +578,25 @@
       }
     },
     {
+      "checked_on": "2026-12-14",
+      "event_id": "pt-1312-porto-mercado-vivo",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-porto",
+      "source_url": "https://www.agenda-porto.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-20",
+            "start": "2026-12-19"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-11-26",
       "event_id": "pt-1312-porto-praca-da-fantasia",
       "recurrence": {
@@ -655,6 +712,25 @@
       "unverified_reason": "homepage-only"
     },
     {
+      "checked_on": "2026-12-10",
+      "event_id": "pt-1506-moita-mercado-de-natal-na-moita",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-moita",
+      "source_url": "https://www.cm-moita.pt/conhecer/agenda-de-eventos",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-24",
+            "start": "2026-12-01"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-09-24",
       "event_id": "pt-1508-palmela-feira-medieval-de-palmela",
       "recurrence": {
@@ -686,6 +762,25 @@
           {
             "end": "2026-09-08",
             "start": "2026-09-03"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-08",
+      "event_id": "pt-1508-palmela-sopa-caramela-na-praca",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-palmela",
+      "source_url": "https://www.cm-palmela.pt/viver/cultura/agenda-de-eventos",
+      "timing": {
+        "dates": [
+          {
+            "end": "2027-02-27",
+            "start": "2026-11-14"
           }
         ],
         "level": "published",
