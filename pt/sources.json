@@ -14,6 +14,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-alandroal",
+      "label": "Câmara Municipal de Alandroal"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-alcacer-do-sal",
       "label": "Câmara Municipal de Alcácer do Sal"
     },
@@ -84,6 +89,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-borba",
+      "label": "Câmara Municipal de Borba"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-cadaval",
       "label": "Câmara Municipal do Cadaval"
     },
@@ -131,6 +141,11 @@
       "authority_tier": "municipality",
       "id": "pt-cm-elvas",
       "label": "Câmara Municipal de Elvas"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-evora",
+      "label": "Câmara Municipal de Évora"
     },
     {
       "authority_tier": "municipality",
@@ -249,6 +264,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-montemor-o-novo",
+      "label": "Câmara Municipal de Montemor-o-Novo"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-montijo",
       "label": "Câmara Municipal do Montijo"
     },
@@ -256,6 +276,11 @@
       "authority_tier": "municipality",
       "id": "pt-cm-mora",
       "label": "Câmara Municipal de Mora"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-mourao",
+      "label": "Câmara Municipal de Mourão"
     },
     {
       "authority_tier": "municipality",
@@ -331,6 +356,11 @@
       "authority_tier": "municipality",
       "id": "pt-cm-redondo",
       "label": "Câmara Municipal de Redondo"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-reguengos-de-monsaraz",
+      "label": "Câmara Municipal de Reguengos de Monsaraz"
     },
     {
       "authority_tier": "municipality",
@@ -480,7 +510,7 @@
     {
       "authority_tier": "municipality",
       "id": "pt-cm-vila-vicosa",
-      "label": "Câmara Municipal de Vila Vicosa"
+      "label": "Câmara Municipal de Vila Viçosa"
     },
     {
       "authority_tier": "municipality",
