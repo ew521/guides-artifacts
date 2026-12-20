@@ -1099,6 +1099,31 @@
     },
     {
       "aliases": [
+        "Feira de Natal",
+        "Feira de Natal do Concelho de Vila Franca de Xira",
+        "Feira de Natal - Roda gigante",
+        "artesanato e magia"
+      ],
+      "categories": [
+        "food",
+        "culture"
+      ],
+      "event_id": "pt-1114-vila-franca-de-xira-feira-de-natal",
+      "local_name": "Feira de Natal",
+      "locality": {
+        "island": null,
+        "municipality": "Vila Franca de Xira",
+        "municipality_code": "1114",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "Vila Franca de Xira Christmas Fair",
+      "source_url": "https://agenda.cm-vfxira.pt/"
+    },
+    {
+      "aliases": [
         "Xira Wine Fest"
       ],
       "categories": [

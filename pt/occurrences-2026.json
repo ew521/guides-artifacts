@@ -502,6 +502,25 @@
       "unverified_reason": "homepage-only"
     },
     {
+      "checked_on": "2026-12-20",
+      "event_id": "pt-1114-vila-franca-de-xira-feira-de-natal",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-vila-franca-de-xira",
+      "source_url": "https://agenda.cm-vfxira.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-30",
+            "start": "2026-11-27"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-09-24",
       "event_id": "pt-1114-vila-franca-de-xira-xira-wine-fest",
       "recurrence": {
