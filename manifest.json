@@ -28,10 +28,10 @@
           "sha256": "1286988ea955b486f7abb88a83f9b240a4ce1e134488f2038429934ce1ff549a"
         },
         {
-          "bytes": 16585,
+          "bytes": 18088,
           "kind": "sources",
           "path": "pt/sources.json",
-          "sha256": "b545a80fe057da488b03dc973227d66256759a9bcba99cf9171fe64317edbdb8"
+          "sha256": "310bb4065d2b9aa497c92c646987ebd6891e4b087002ab5bf535be91f24590ab"
         },
         {
           "bytes": 60911,
@@ -43,6 +43,6 @@
       "schema_version": 4
     }
   ],
-  "generated_on": "2026-12-20",
+  "generated_on": "2026-12-29",
   "manifest_version": 1
 }

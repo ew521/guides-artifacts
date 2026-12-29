@@ -39,6 +39,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-alijo",
+      "label": "Câmara Municipal de Alijó"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-aljezur",
       "label": "Câmara Municipal de Aljezur"
     },
@@ -94,6 +99,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-boticas",
+      "label": "Câmara Municipal de Boticas"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-cadaval",
       "label": "Câmara Municipal do Cadaval"
     },
@@ -136,6 +146,11 @@
       "authority_tier": "municipality",
       "id": "pt-cm-castro-marim",
       "label": "Câmara Municipal de Castro Marim"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-chaves",
+      "label": "Câmara Municipal de Chaves"
     },
     {
       "authority_tier": "municipality",
@@ -264,6 +279,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-montalegre",
+      "label": "Câmara Municipal de Montalegre"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-montemor-o-novo",
       "label": "Câmara Municipal de Montemor-o-Novo"
     },
@@ -281,6 +301,11 @@
       "authority_tier": "municipality",
       "id": "pt-cm-mourao",
       "label": "Câmara Municipal de Mourão"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-murca",
+      "label": "Câmara Municipal de Murça"
     },
     {
       "authority_tier": "municipality",
@@ -334,6 +359,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-peso-da-regua",
+      "label": "Câmara Municipal do Peso da Régua"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-portimao",
       "label": "Câmara Municipal de Portimão"
     },
@@ -369,8 +399,18 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-ribeira-de-pena",
+      "label": "Câmara Municipal de Ribeira de Pena"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-sabrosa",
       "label": "Câmara Municipal de Sabrosa"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-santa-marta-de-penaguiao",
+      "label": "Câmara Municipal de Santa Marta de Penaguião"
     },
     {
       "authority_tier": "municipality",
@@ -454,6 +494,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-valpacos",
+      "label": "Câmara Municipal de Valpaços"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-vendas-novas",
       "label": "Câmara Municipal de Vendas Novas"
     },
@@ -496,6 +541,16 @@
       "authority_tier": "municipality",
       "id": "pt-cm-vila-nova-de-poiares",
       "label": "Câmara Municipal de Vila Nova de Poiares"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-vila-pouca-de-aguiar",
+      "label": "Câmara Municipal de Vila Pouca de Aguiar"
+    },
+    {
+      "authority_tier": "municipality",
+      "id": "pt-cm-vila-real",
+      "label": "Câmara Municipal de Vila Real"
     },
     {
       "authority_tier": "municipality",
