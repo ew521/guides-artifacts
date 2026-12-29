@@ -77,6 +77,25 @@
         "level": "published",
         "window": null
       }
+    },
+    {
+      "checked_on": "2026-12-28",
+      "event_id": "pt-1418-tomar-festa-dos-tabuleiros",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-tabuleiros-official",
+      "source_url": "https://www.tabuleiros.com.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2027-07-12",
+            "start": "2027-07-03"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
     }
   ],
   "schema_version": 4,
