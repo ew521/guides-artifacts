@@ -638,6 +638,28 @@
     },
     {
       "aliases": [
+        "Jazz nas Adegas"
+      ],
+      "categories": [
+        "wine",
+        "culture"
+      ],
+      "event_id": "pt-0813-silves-jazz-nas-adegas",
+      "local_name": "Jazz nas Adegas",
+      "locality": {
+        "island": null,
+        "municipality": "Silves",
+        "municipality_code": "0813",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Jazz in the Wineries",
+      "source_url": "https://www.cm-silves.pt/pt/noticias-listagem.aspx"
+    },
+    {
+      "aliases": [
         "Feira da Dieta Mediterrânica"
       ],
       "categories": [

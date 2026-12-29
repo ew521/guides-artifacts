@@ -22,10 +22,10 @@
           "sha256": "caae3dd749250feb3d50bc8ebd41a8bd4d18271e2c3904dc78d17ba898739b46"
         },
         {
-          "bytes": 2460,
+          "bytes": 2928,
           "kind": "occurrences",
           "path": "pt/occurrences-2027.json",
-          "sha256": "6c51b374b9ead38b694f23d58f716e4ea5339a0e69e414e370d2d35191024b0f"
+          "sha256": "ff473c21deb96da3dbe4bcd28f0c993a124f01b21bbbb838f7b7fbe03f94d07a"
         },
         {
           "bytes": 18088,
@@ -34,10 +34,10 @@
           "sha256": "310bb4065d2b9aa497c92c646987ebd6891e4b087002ab5bf535be91f24590ab"
         },
         {
-          "bytes": 60964,
+          "bytes": 61550,
           "kind": "teaser",
           "path": "pt/teaser.json",
-          "sha256": "3b001f270f20e1f65ad53f82c8d3f0ed6e72d1d55e73bfb5e49aae87454632b5"
+          "sha256": "0f2e90af60d13d9ad5035b7d82269e43133a24eab54ad153c804a2165a648f9d"
         }
       ],
       "schema_version": 4

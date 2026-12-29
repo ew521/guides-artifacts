@@ -22,6 +22,25 @@
       }
     },
     {
+      "checked_on": "2026-12-20",
+      "event_id": "pt-0813-silves-jazz-nas-adegas",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-silves",
+      "source_url": "https://www.cm-silves.pt/pt/noticias-listagem.aspx",
+      "timing": {
+        "dates": [
+          {
+            "end": "2027-01-09",
+            "start": "2027-01-08"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-11-01",
       "event_id": "pt-1101-alenquer-alma-do-vinho",
       "recurrence": {
