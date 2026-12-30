@@ -443,6 +443,27 @@
     },
     {
       "aliases": [
+        "Feira da Perdiz"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-0802-alcoutim-feira-da-perdiz",
+      "local_name": "Feira da Perdiz",
+      "locality": {
+        "island": null,
+        "municipality": "Alcoutim",
+        "municipality_code": "0802",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Partridge Fair",
+      "source_url": "https://cm-alcoutim.pt/agenda"
+    },
+    {
+      "aliases": [
         "Festas de Aljezur"
       ],
       "categories": [
@@ -525,6 +546,28 @@
       },
       "name": "Faro Enchanted Garden",
       "source_url": "https://www.cm-faro.pt/pt/agenda.aspx"
+    },
+    {
+      "aliases": [
+        "Lagoa Wine Show"
+      ],
+      "categories": [
+        "wine",
+        "food"
+      ],
+      "event_id": "pt-0806-lagoa-lagoa-wine-show",
+      "local_name": "Lagoa Wine Show",
+      "locality": {
+        "island": null,
+        "municipality": "Lagoa",
+        "municipality_code": "0806",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Lagoa Wine Show",
+      "source_url": "https://www.cm-lagoa.pt/conhecer/eventos/evento/lagoa-wine-show-2026"
     },
     {
       "aliases": [
@@ -897,6 +940,27 @@
     },
     {
       "aliases": [
+        "Quinzena da Codorniz"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-1101-alenquer-quinzena-da-codorniz",
+      "local_name": "Quinzena da Codorniz",
+      "locality": {
+        "island": null,
+        "municipality": "Alenquer",
+        "municipality_code": "1101",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "Quail Fortnight",
+      "source_url": "https://www.alenquer.pt/agenda"
+    },
+    {
+      "aliases": [
         "Festa da Vinha e do Vinho"
       ],
       "categories": [
@@ -1198,6 +1262,27 @@
       },
       "name": "Bucelas Wine and Harvest Festival",
       "source_url": "https://cm-loures.pt/ListaAgenda.aspx"
+    },
+    {
+      "aliases": [
+        "Festival das Sopas"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-1112-sobral-de-monte-agraco-festival-das-sopas",
+      "local_name": "Festival das Sopas",
+      "locality": {
+        "island": null,
+        "municipality": "Sobral de Monte Agraço",
+        "municipality_code": "1112",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "Soup Festival",
+      "source_url": "https://www.cm-sobral.pt/agenda?device=1"
     },
     {
       "aliases": [
@@ -1503,7 +1588,8 @@
         "region": "Continente",
         "subdivision": "Porto"
       },
-      "name": "Agrival"
+      "name": "Agrival",
+      "source_url": "https://www.cm-penafiel.pt/areas-de-intervencao/comunicacao/noticias/noticia/agrival-2026-arranca-a-21-de-agosto-com-ministro-da-agricultura-e-um-recinto-renovado"
     },
     {
       "aliases": [

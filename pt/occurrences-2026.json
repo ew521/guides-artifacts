@@ -139,6 +139,25 @@
       "unverified_reason": "homepage-only"
     },
     {
+      "checked_on": "2026-10-11",
+      "event_id": "pt-0802-alcoutim-feira-da-perdiz",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-alcoutim",
+      "source_url": "https://cm-alcoutim.pt/agenda",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-10-11",
+            "start": "2026-10-10"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-12-26",
       "event_id": "pt-0803-aljezur-festival-da-batata-doce-de-aljezur",
       "recurrence": {
@@ -170,6 +189,25 @@
           {
             "end": "2026-12-24",
             "start": "2026-12-01"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-26",
+      "event_id": "pt-0806-lagoa-lagoa-wine-show",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-lagoa",
+      "source_url": "https://www.cm-lagoa.pt/conhecer/eventos/evento/lagoa-wine-show-2026",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-06-09",
+            "start": "2026-06-05"
           }
         ],
         "level": "published",
@@ -426,6 +464,25 @@
     },
     {
       "checked_on": "2026-11-20",
+      "event_id": "pt-1101-alenquer-quinzena-da-codorniz",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-alenquer",
+      "source_url": "https://www.alenquer.pt/agenda",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-11-22",
+            "start": "2026-11-01"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-11-20",
       "event_id": "pt-1102-arruda-dos-vinhos-festa-da-vinha-e-do-vinho",
       "recurrence": {
         "level": "confirmed"
@@ -570,6 +627,25 @@
           {
             "end": "2026-10-11",
             "start": "2026-10-09"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-02",
+      "event_id": "pt-1112-sobral-de-monte-agraco-festival-das-sopas",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-sobral-de-monte-agraco",
+      "source_url": "https://www.cm-sobral.pt/agenda?device=1",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-05",
+            "start": "2026-12-04"
           }
         ],
         "level": "published",
