@@ -405,6 +405,25 @@
       }
     },
     {
+      "checked_on": "2026-12-26",
+      "event_id": "pt-0814-tavira-feira-da-dieta-mediterranica",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-tavira",
+      "source_url": "https://visitartavira.pt/evento/xii-feira-da-dieta-mediterranica/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-09-06",
+            "start": "2026-09-03"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-10-08",
       "event_id": "pt-0816-vila-real-de-santo-antonio-feira-da-praia-vila-real-de-santo-antonio",
       "recurrence": {
@@ -970,6 +989,25 @@
           {
             "end": "2026-06-07",
             "start": "2026-06-04"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-26",
+      "event_id": "pt-1317-vila-nova-de-gaia-festa-da-broa-de-avintes",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-jf-avintes-official",
+      "source_url": "https://jfavintes.pt/blog-detail?post=624453",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-08-09",
+            "start": "2026-08-04"
           }
         ],
         "level": "published",

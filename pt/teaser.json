@@ -825,7 +825,8 @@
         "region": "Continente",
         "subdivision": "Faro"
       },
-      "name": "Tavira Mediterranean Diet Fair"
+      "name": "Tavira Mediterranean Diet Fair",
+      "source_url": "https://visitartavira.pt/evento/xii-feira-da-dieta-mediterranica/"
     },
     {
       "aliases": [
@@ -1829,6 +1830,27 @@
         "subdivision": "Porto"
       },
       "name": "Vila do Conde Gastronomy Fair"
+    },
+    {
+      "aliases": [
+        "Festa da Broa de Avintes"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-1317-vila-nova-de-gaia-festa-da-broa-de-avintes",
+      "local_name": "Festa da Broa de Avintes",
+      "locality": {
+        "island": null,
+        "municipality": "Vila Nova de Gaia",
+        "municipality_code": "1317",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Avintes Cornbread Festival",
+      "source_url": "https://jfavintes.pt/blog-detail?post=624453"
     },
     {
       "aliases": [
