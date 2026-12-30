@@ -329,6 +329,11 @@
     },
     {
       "authority_tier": "municipality",
+      "id": "pt-cm-olhao",
+      "label": "Câmara Municipal de Olhão"
+    },
+    {
+      "authority_tier": "municipality",
       "id": "pt-cm-pacos-de-ferreira",
       "label": "Câmara Municipal de Paços de Ferreira"
     },
@@ -609,6 +614,11 @@
     },
     {
       "authority_tier": "organiser",
+      "id": "pt-feiradegastronomia-official",
+      "label": "Feira de Gastronomia de Vila do Conde"
+    },
+    {
+      "authority_tier": "organiser",
       "id": "pt-feiradoano-official",
       "label": "Feira do Ano, Montemor-o-Velho (organiser)"
     },
@@ -641,6 +651,11 @@
       "authority_tier": "organiser",
       "id": "pt-grandes-escolhas",
       "label": "Grandes Escolhas"
+    },
+    {
+      "authority_tier": "organiser",
+      "id": "pt-jf-avintes-official",
+      "label": "Junta de Freguesia de Avintes"
     },
     {
       "authority_tier": "organiser",

@@ -28,10 +28,10 @@
           "sha256": "ff473c21deb96da3dbe4bcd28f0c993a124f01b21bbbb838f7b7fbe03f94d07a"
         },
         {
-          "bytes": 18088,
+          "bytes": 18499,
           "kind": "sources",
           "path": "pt/sources.json",
-          "sha256": "310bb4065d2b9aa497c92c646987ebd6891e4b087002ab5bf535be91f24590ab"
+          "sha256": "53a212210fb9900a9bbcd761501306bc2567d30582c40a0e12dcb1bdf3dc21e5"
         },
         {
           "bytes": 71068,
