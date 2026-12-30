@@ -464,6 +464,27 @@
     },
     {
       "aliases": [
+        "Festival da Batata-Doce de Aljezur"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-0803-aljezur-festival-da-batata-doce-de-aljezur",
+      "local_name": "Festival da Batata-Doce de Aljezur",
+      "locality": {
+        "island": null,
+        "municipality": "Aljezur",
+        "municipality_code": "0803",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Aljezur Sweet Potato Festival",
+      "source_url": "https://cm-aljezur.pt/pt/noticias-listagem.aspx"
+    },
+    {
+      "aliases": [
         "Festival F"
       ],
       "categories": [
@@ -638,6 +659,48 @@
     },
     {
       "aliases": [
+        "Feira dos Frutos Secos de Alcantarilha"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-0813-silves-feira-dos-frutos-secos-de-alcantarilha",
+      "local_name": "Feira dos Frutos Secos de Alcantarilha",
+      "locality": {
+        "island": null,
+        "municipality": "Silves",
+        "municipality_code": "0813",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Alcantarilha Dried Fruit Fair",
+      "source_url": "https://www.cm-silves.pt/pt/agenda.aspx?page=3"
+    },
+    {
+      "aliases": [
+        "Festival Comidas d'Monte"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-0813-silves-festival-comidas-d-monte",
+      "local_name": "Festival Comidas d'Monte",
+      "locality": {
+        "island": null,
+        "municipality": "Silves",
+        "municipality_code": "0813",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Comidas d'Monte Festival",
+      "source_url": "https://www.cm-silves.pt/pt/noticias-listagem.aspx"
+    },
+    {
+      "aliases": [
         "Jazz nas Adegas"
       ],
       "categories": [
@@ -657,6 +720,48 @@
       },
       "name": "Jazz in the Wineries",
       "source_url": "https://www.cm-silves.pt/pt/noticias-listagem.aspx"
+    },
+    {
+      "aliases": [
+        "Mostra Papas de Milho"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-0813-silves-mostra-papas-de-milho",
+      "local_name": "Mostra Papas de Milho",
+      "locality": {
+        "island": null,
+        "municipality": "Silves",
+        "municipality_code": "0813",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Corn Porridge Show",
+      "source_url": "https://www.cm-silves.pt/pt/agenda.aspx?page=7"
+    },
+    {
+      "aliases": [
+        "Semana Gastronómica de São Bartolomeu de Messines"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-0813-silves-semana-gastronomica-de-sao-bartolomeu-de-messines",
+      "local_name": "Semana Gastronómica de São Bartolomeu de Messines",
+      "locality": {
+        "island": null,
+        "municipality": "Silves",
+        "municipality_code": "0813",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "São Bartolomeu de Messines Gastronomy Week",
+      "source_url": "https://www.cm-silves.pt/pt/agenda.aspx"
     },
     {
       "aliases": [
@@ -789,6 +894,27 @@
       },
       "name": "Alma do Vinho",
       "source_url": "https://www.alenquer.pt/noticias/alma-do-vinho-2026"
+    },
+    {
+      "aliases": [
+        "Festa da Vinha e do Vinho"
+      ],
+      "categories": [
+        "wine"
+      ],
+      "event_id": "pt-1102-arruda-dos-vinhos-festa-da-vinha-e-do-vinho",
+      "local_name": "Festa da Vinha e do Vinho",
+      "locality": {
+        "island": null,
+        "municipality": "Arruda dos Vinhos",
+        "municipality_code": "1102",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "Vine and Wine Festival",
+      "source_url": "https://www.cm-arruda.pt/comunicar/noticias"
     },
     {
       "aliases": [
@@ -1075,6 +1201,27 @@
     },
     {
       "aliases": [
+        "Feira Rural de Torres Vedras"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-1113-torres-vedras-feira-rural-de-torres-vedras",
+      "local_name": "Feira Rural de Torres Vedras",
+      "locality": {
+        "island": null,
+        "municipality": "Torres Vedras",
+        "municipality_code": "1113",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "Torres Vedras Rural Fair",
+      "source_url": "https://www.cm-tvedras.pt/agenda/"
+    },
+    {
+      "aliases": [
         "Festas de Torres Vedras"
       ],
       "categories": [
@@ -1142,6 +1289,48 @@
         "subdivision": "Lisboa"
       },
       "name": "Vila Franca de Xira Christmas Fair",
+      "source_url": "https://agenda.cm-vfxira.pt/"
+    },
+    {
+      "aliases": [
+        "Março, Mês do Sável"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-1114-vila-franca-de-xira-marco-mes-do-savel",
+      "local_name": "Março, Mês do Sável",
+      "locality": {
+        "island": null,
+        "municipality": "Vila Franca de Xira",
+        "municipality_code": "1114",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "March, Month of the Shad",
+      "source_url": "https://agenda.cm-vfxira.pt/"
+    },
+    {
+      "aliases": [
+        "Novembro, Mês do Torricado e dos Sabores do Campo"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-1114-vila-franca-de-xira-novembro-mes-do-torricado-e-dos-sabores-do-campo",
+      "local_name": "Novembro, Mês do Torricado e dos Sabores do Campo",
+      "locality": {
+        "island": null,
+        "municipality": "Vila Franca de Xira",
+        "municipality_code": "1114",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Lisboa"
+      },
+      "name": "November, Month of Torricado and Country Flavours",
       "source_url": "https://agenda.cm-vfxira.pt/"
     },
     {
@@ -1251,6 +1440,28 @@
       },
       "name": "Roast Lamb and Oven-Baked Rice Festival",
       "source_url": "https://cm-baiao.pt/agenda/"
+    },
+    {
+      "aliases": [
+        "Fim de Semana Gastronómico de Felgueiras",
+        "Festival do Pão de Ló"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-1303-felgueiras-fim-de-semana-gastronomico-de-felgueiras",
+      "local_name": "Fim de Semana Gastronómico de Felgueiras",
+      "locality": {
+        "island": null,
+        "municipality": "Felgueiras",
+        "municipality_code": "1303",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Felgueiras Gastronomy Weekend",
+      "source_url": "https://cm-felgueiras.pt/municipio/imprensa/noticias/page/13/"
     },
     {
       "aliases": [
@@ -1489,6 +1700,28 @@
       },
       "name": "Santo Tirso Christmas",
       "source_url": "https://www.cm-stirso.pt/pages/10"
+    },
+    {
+      "aliases": [
+        "Feira da Regueifa e do Biscoito",
+        "Mercado Oitocentista"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-1315-valongo-feira-da-regueifa-e-do-biscoito",
+      "local_name": "Feira da Regueifa e do Biscoito",
+      "locality": {
+        "island": null,
+        "municipality": "Valongo",
+        "municipality_code": "1315",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Regueifa and Biscuit Fair",
+      "source_url": "https://www.cm-valongo.pt/descobrir/eventos?events_list_43_page=6"
     },
     {
       "aliases": [

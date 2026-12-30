@@ -139,6 +139,25 @@
       "unverified_reason": "homepage-only"
     },
     {
+      "checked_on": "2026-12-26",
+      "event_id": "pt-0803-aljezur-festival-da-batata-doce-de-aljezur",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-aljezur",
+      "source_url": "https://cm-aljezur.pt/pt/noticias-listagem.aspx",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-11-29",
+            "start": "2026-11-27"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-12-02",
       "event_id": "pt-0805-faro-jardim-encantado",
       "recurrence": {
@@ -272,6 +291,82 @@
       }
     },
     {
+      "checked_on": "2026-11-01",
+      "event_id": "pt-0813-silves-feira-dos-frutos-secos-de-alcantarilha",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-silves",
+      "source_url": "https://www.cm-silves.pt/pt/agenda.aspx?page=3",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-09-06",
+            "start": "2026-09-04"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-10-04",
+      "event_id": "pt-0813-silves-festival-comidas-d-monte",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-silves",
+      "source_url": "https://www.cm-silves.pt/pt/noticias-listagem.aspx",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-10-04",
+            "start": "2026-10-02"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-10-08",
+      "event_id": "pt-0813-silves-mostra-papas-de-milho",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-silves",
+      "source_url": "https://www.cm-silves.pt/pt/agenda.aspx?page=7",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-05-31",
+            "start": "2026-05-29"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-14",
+      "event_id": "pt-0813-silves-semana-gastronomica-de-sao-bartolomeu-de-messines",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-silves",
+      "source_url": "https://www.cm-silves.pt/pt/agenda.aspx",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-12-06",
+            "start": "2026-11-27"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-10-08",
       "event_id": "pt-0816-vila-real-de-santo-antonio-feira-da-praia-vila-real-de-santo-antonio",
       "recurrence": {
@@ -323,6 +418,25 @@
           {
             "end": "2026-09-20",
             "start": "2026-09-17"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-11-20",
+      "event_id": "pt-1102-arruda-dos-vinhos-festa-da-vinha-e-do-vinho",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-arruda-dos-vinhos",
+      "source_url": "https://www.cm-arruda.pt/comunicar/noticias",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-11-08",
+            "start": "2026-11-05"
           }
         ],
         "level": "published",
@@ -463,6 +577,25 @@
       }
     },
     {
+      "checked_on": "2026-10-01",
+      "event_id": "pt-1113-torres-vedras-feira-rural-de-torres-vedras",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-torres-vedras",
+      "source_url": "https://www.cm-tvedras.pt/agenda/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-10-03",
+            "start": "2026-10-03"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-10-02",
       "event_id": "pt-1113-torres-vedras-festas-de-torres-vedras",
       "recurrence": {
@@ -521,6 +654,44 @@
       }
     },
     {
+      "checked_on": "2026-12-26",
+      "event_id": "pt-1114-vila-franca-de-xira-marco-mes-do-savel",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-vila-franca-de-xira",
+      "source_url": "https://agenda.cm-vfxira.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-03-31",
+            "start": "2026-03-01"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-26",
+      "event_id": "pt-1114-vila-franca-de-xira-novembro-mes-do-torricado-e-dos-sabores-do-campo",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-vila-franca-de-xira",
+      "source_url": "https://agenda.cm-vfxira.pt/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-11-30",
+            "start": "2026-11-01"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-09-24",
       "event_id": "pt-1114-vila-franca-de-xira-xira-wine-fest",
       "recurrence": {
@@ -552,6 +723,44 @@
           {
             "end": "2026-10-25",
             "start": "2026-10-23"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-10-08",
+      "event_id": "pt-1303-felgueiras-fim-de-semana-gastronomico-de-felgueiras",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-felgueiras",
+      "source_url": "https://cm-felgueiras.pt/municipio/imprensa/noticias/page/13/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-03-29",
+            "start": "2026-03-27"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-26",
+      "event_id": "pt-1311-penafiel-agrival",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-penafiel",
+      "source_url": "https://www.cm-penafiel.pt/areas-de-intervencao/comunicacao/noticias/noticia/agrival-2026-arranca-a-21-de-agosto-com-ministro-da-agricultura-e-um-recinto-renovado",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-08-30",
+            "start": "2026-08-21"
           }
         ],
         "level": "published",
@@ -666,6 +875,25 @@
           {
             "end": "2026-12-31",
             "start": "2026-11-28"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-10-08",
+      "event_id": "pt-1315-valongo-feira-da-regueifa-e-do-biscoito",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-valongo",
+      "source_url": "https://www.cm-valongo.pt/descobrir/eventos?events_list_43_page=6",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-06-07",
+            "start": "2026-06-04"
           }
         ],
         "level": "published",
