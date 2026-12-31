@@ -16,10 +16,10 @@
           "sha256": "5c5017f47f7db39e382107d92ace76b2f9c51eed009ab45e7eaabef3c129aa3b"
         },
         {
-          "bytes": 30530,
+          "bytes": 31536,
           "kind": "occurrences",
           "path": "pt/occurrences-2026.json",
-          "sha256": "fe19320f0fc56335601c92034f364a6628f553d5908b7430b31bf3b336dffc2f"
+          "sha256": "be3b97295cbae6f2cc5214236f4079e06082b4bc242a229f2790e2727ec6ad6b"
         },
         {
           "bytes": 2928,
@@ -34,15 +34,15 @@
           "sha256": "53a212210fb9900a9bbcd761501306bc2567d30582c40a0e12dcb1bdf3dc21e5"
         },
         {
-          "bytes": 71774,
+          "bytes": 72443,
           "kind": "teaser",
           "path": "pt/teaser.json",
-          "sha256": "cdafc66fcf5ba15c53a4bbc940a92d06fc37bb75e51522e04f51cd7d5ed16a25"
+          "sha256": "059f4b08154f2f638d2b8c8d79fba9fa84cf3e8f0fc0391e588afd31d82acfd8"
         }
       ],
       "schema_version": 4
     }
   ],
-  "generated_on": "2026-12-30",
+  "generated_on": "2026-12-31",
   "manifest_version": 1
 }

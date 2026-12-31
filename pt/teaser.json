@@ -1,7 +1,7 @@
 {
   "country": "pt",
   "counts": {
-    "dated": 7
+    "dated": 6
   },
   "kind": "teaser",
   "records": [
@@ -677,6 +677,27 @@
       },
       "name": "Almancil Christmas Market",
       "source_url": "https://www.cm-loule.pt/pt/agenda.aspx?page=2"
+    },
+    {
+      "aliases": [
+        "Festival do Marisco"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-0810-olhao-festival-do-marisco",
+      "local_name": "Festival do Marisco",
+      "locality": {
+        "island": null,
+        "municipality": "Olhão",
+        "municipality_code": "0810",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Seafood Festival",
+      "source_url": "https://eventos.cm-olhao.pt/39095/38-festival-do-marisco-daniela-mercury"
     },
     {
       "aliases": [
@@ -1829,7 +1850,8 @@
         "region": "Continente",
         "subdivision": "Porto"
       },
-      "name": "Vila do Conde Gastronomy Fair"
+      "name": "Vila do Conde Gastronomy Fair",
+      "source_url": "https://feiradegastronomia.com/sobre/edicao-2026/"
     },
     {
       "aliases": [

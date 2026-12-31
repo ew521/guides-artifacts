@@ -310,6 +310,25 @@
       }
     },
     {
+      "checked_on": "2026-12-26",
+      "event_id": "pt-0810-olhao-festival-do-marisco",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-olhao",
+      "source_url": "https://eventos.cm-olhao.pt/39095/38-festival-do-marisco-daniela-mercury",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-08-15",
+            "start": "2026-08-10"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-10-08",
       "event_id": "pt-0811-portimao-festival-da-sardinha",
       "recurrence": {
@@ -989,6 +1008,25 @@
           {
             "end": "2026-06-07",
             "start": "2026-06-04"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-12-26",
+      "event_id": "pt-1316-vila-do-conde-feira-de-gastronomia-de-vila-do-conde",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-feiradegastronomia-official",
+      "source_url": "https://feiradegastronomia.com/sobre/edicao-2026/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-08-30",
+            "start": "2026-08-21"
           }
         ],
         "level": "published",
