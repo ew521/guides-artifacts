@@ -701,6 +701,27 @@
     },
     {
       "aliases": [
+        "Alvor Wine Tasting"
+      ],
+      "categories": [
+        "wine"
+      ],
+      "event_id": "pt-0811-portimao-alvor-wine-tasting",
+      "local_name": "Alvor Wine Tasting",
+      "locality": {
+        "island": null,
+        "municipality": "Portimão",
+        "municipality_code": "0811",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Alvor Wine Tasting",
+      "source_url": "https://vivaportimao.pt/a-nao-perder"
+    },
+    {
+      "aliases": [
         "Festival da Sardinha"
       ],
       "categories": [
@@ -826,6 +847,27 @@
       },
       "name": "São Bartolomeu de Messines Gastronomy Week",
       "source_url": "https://www.cm-silves.pt/pt/agenda.aspx"
+    },
+    {
+      "aliases": [
+        "Silves Beer Fest"
+      ],
+      "categories": [
+        "food"
+      ],
+      "event_id": "pt-0813-silves-silves-beer-fest",
+      "local_name": "Silves Beer Fest",
+      "locality": {
+        "island": null,
+        "municipality": "Silves",
+        "municipality_code": "0813",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Faro"
+      },
+      "name": "Silves Beer Fest",
+      "source_url": "https://www.cm-silves.pt/pt/noticias-listagem.aspx?page=13"
     },
     {
       "aliases": [
@@ -1593,6 +1635,27 @@
     },
     {
       "aliases": [
+        "Dia Mundial do Enoturismo"
+      ],
+      "categories": [
+        "wine"
+      ],
+      "event_id": "pt-1307-marco-de-canaveses-dia-mundial-do-enoturismo",
+      "local_name": "Dia Mundial do Enoturismo",
+      "locality": {
+        "island": null,
+        "municipality": "Marco de Canaveses",
+        "municipality_code": "1307",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "World Wine Tourism Day",
+      "source_url": "https://www.cm-marco-canaveses.pt/viver/noticias/"
+    },
+    {
+      "aliases": [
         "Agrival"
       ],
       "categories": [
@@ -1741,6 +1804,28 @@
       },
       "name": "Mercado Vivo Christmas Market",
       "source_url": "https://www.agenda-porto.pt/"
+    },
+    {
+      "aliases": [
+        "Port Wine Day",
+        "Dia do Vinho do Porto"
+      ],
+      "categories": [
+        "wine"
+      ],
+      "event_id": "pt-1312-porto-port-wine-day",
+      "local_name": "Port Wine Day",
+      "locality": {
+        "island": null,
+        "municipality": "Porto",
+        "municipality_code": "1312",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Port Wine Day",
+      "source_url": "https://www.ivdp.pt/pt/comunicacao/noticias/"
     },
     {
       "aliases": [
