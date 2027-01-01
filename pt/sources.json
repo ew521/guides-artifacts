@@ -654,6 +654,11 @@
     },
     {
       "authority_tier": "organiser",
+      "id": "pt-ivdp",
+      "label": "Instituto dos Vinhos do Douro e do Porto"
+    },
+    {
+      "authority_tier": "organiser",
       "id": "pt-jf-avintes-official",
       "label": "Junta de Freguesia de Avintes"
     },
