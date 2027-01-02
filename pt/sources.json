@@ -679,6 +679,11 @@
     },
     {
       "authority_tier": "regional",
+      "id": "pt-turismo-centro",
+      "label": "Turismo Centro de Portugal"
+    },
+    {
+      "authority_tier": "regional",
       "id": "pt-visitlisboa",
       "label": "Turismo de Lisboa"
     },

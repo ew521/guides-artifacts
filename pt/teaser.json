@@ -1084,7 +1084,8 @@
         "region": "Continente",
         "subdivision": "Lisboa"
       },
-      "name": "Adiafas Festivities and Light Wine Festival"
+      "name": "Adiafas Festivities and Light Wine Festival",
+      "source_url": "https://turismodocentro.pt/evento/festa-das-adiafas-e-festival-nacional-do-vinho-leve/"
     },
     {
       "aliases": [
@@ -1611,6 +1612,28 @@
       },
       "name": "Felgueiras Gastronomy Weekend",
       "source_url": "https://cm-felgueiras.pt/municipio/imprensa/noticias/page/13/"
+    },
+    {
+      "aliases": [
+        "Vinho Verde & Street Food"
+      ],
+      "categories": [
+        "food",
+        "wine"
+      ],
+      "event_id": "pt-1303-felgueiras-vinho-verde-street-food",
+      "local_name": "Vinho Verde & Street Food",
+      "locality": {
+        "island": null,
+        "municipality": "Felgueiras",
+        "municipality_code": "1303",
+        "parish_code": null,
+        "precision": "municipality",
+        "region": "Continente",
+        "subdivision": "Porto"
+      },
+      "name": "Felgueiras Vinho Verde & Street Food",
+      "source_url": "https://cm-felgueiras.pt/vinho-verde-street-food-2026-promete-tres-dias-de-sabores-animacao-e-boa-musica/"
     },
     {
       "aliases": [

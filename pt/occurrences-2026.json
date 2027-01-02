@@ -577,6 +577,25 @@
       }
     },
     {
+      "checked_on": "2026-12-31",
+      "event_id": "pt-1104-cadaval-festas-das-adiafas-e-festival-do-vinho-leve",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-turismo-centro",
+      "source_url": "https://turismodocentro.pt/evento/festa-das-adiafas-e-festival-nacional-do-vinho-leve/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-10-25",
+            "start": "2026-10-17"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
       "checked_on": "2026-08-31",
       "event_id": "pt-1105-cascais-chefs-on-fire-cascais",
       "recurrence": {
@@ -894,6 +913,25 @@
           {
             "end": "2026-03-29",
             "start": "2026-03-27"
+          }
+        ],
+        "level": "published",
+        "window": null
+      }
+    },
+    {
+      "checked_on": "2026-10-08",
+      "event_id": "pt-1303-felgueiras-vinho-verde-street-food",
+      "recurrence": {
+        "level": "confirmed"
+      },
+      "source_id": "pt-cm-felgueiras",
+      "source_url": "https://cm-felgueiras.pt/vinho-verde-street-food-2026-promete-tres-dias-de-sabores-animacao-e-boa-musica/",
+      "timing": {
+        "dates": [
+          {
+            "end": "2026-08-02",
+            "start": "2026-07-31"
           }
         ],
         "level": "published",

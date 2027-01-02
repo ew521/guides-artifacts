@@ -16,10 +16,10 @@
           "sha256": "5c5017f47f7db39e382107d92ace76b2f9c51eed009ab45e7eaabef3c129aa3b"
         },
         {
-          "bytes": 33429,
+          "bytes": 34506,
           "kind": "occurrences",
           "path": "pt/occurrences-2026.json",
-          "sha256": "9df94a78c5cd45da745b33bc88b2a51f790beea43276b06082e56f1fc5409c65"
+          "sha256": "f9421056604f9b656ee778dee25b66b6d22f915cdef15e88c61aacc3c0749c37"
         },
         {
           "bytes": 2928,
@@ -28,21 +28,21 @@
           "sha256": "ff473c21deb96da3dbe4bcd28f0c993a124f01b21bbbb838f7b7fbe03f94d07a"
         },
         {
-          "bytes": 18630,
+          "bytes": 18756,
           "kind": "sources",
           "path": "pt/sources.json",
-          "sha256": "442f1a9bcd52cc82c0b3e4fd99a17ab666e66c5c419cf79b84ce8832410766dc"
+          "sha256": "29fad695eca7f2ca387750cb2bebe1a74fa18176c412e31f206c404261460ef9"
         },
         {
-          "bytes": 74785,
+          "bytes": 75586,
           "kind": "teaser",
           "path": "pt/teaser.json",
-          "sha256": "dbc19946e230670c69b14ca0d47576e8723aa984282d1f1dbcf7465220bdccac"
+          "sha256": "d81379dc5012e672f61ec21e82b993c7b8d843a7a472c4876584e180903c820c"
         }
       ],
       "schema_version": 4
     }
   ],
-  "generated_on": "2027-01-01",
+  "generated_on": "2027-01-02",
   "manifest_version": 1
 }
